@@ -56,8 +56,9 @@ depending on if you wish to just run the prototype, or wish to develop it furthe
 
 ## Usage
 This is simply a database with an API layer and comes with a `uvicorn` server, so all that needs to be done is:
-1. Make sure your instance of MongoDB is running, and
-2. Run `uvicorn dynamic_consent_backend.main:app` from the root of the repo.
+1. Make sure your instance of MongoDB is running,
+2. Run `uvicorn dynamic_consent_backend.main:app` from the root of the repo, and
+3. Navigate to `127.0.0.1:8000` and execute the `addCounter` mutation with a counter of `1`
 
 ### Changing port
 It should run on port 8000 as the rest of the code assumes that usage and it's hardcoded in many places, but it is possible through the `--port` argument, and a find/replace of 8000.
