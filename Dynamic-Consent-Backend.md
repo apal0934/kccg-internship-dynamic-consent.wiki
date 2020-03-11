@@ -22,8 +22,6 @@ Add or remove a list of organisation types to a user's `consent_orgs` list
 Add or remove a list of DUO codes to a user's `consent_purposes` list
 ### Add/Revoke Consent HPO
 Add or remove a list of HPO terms to a user's `consent_HPOs` list
-### Add counter
-Adds a "counter".
 
 MongoDB assigns randomised strings for user IDs which was not ideal, hence I added a counter that tracks what ID the next created user should have. This only needs to be initialised once, to `1` and then not touched.
 
@@ -57,6 +55,5 @@ depending on if you wish to just run the prototype, or wish to develop it furthe
 ## Usage
 This is simply a database with an API layer and comes with a `uvicorn` server, so all that needs to be done is:
 1. Make sure your instance of MongoDB is running,
-2. Run `uvicorn dynamic_consent_backend.main:app --port [PORT]` from the root of the repo, and
-3. Navigate to `127.0.0.1:[PORT]` and execute the `addCounter` mutation with a counter of `1`
+2. Run `uvicorn dynamic_consent_backend.main:app --port [PORT]` from the root of the repo
 
